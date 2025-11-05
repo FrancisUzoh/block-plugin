@@ -1,0 +1,12 @@
+{
+  "core": "6.8",
+  "plugins": [
+    "."
+  ],
+  "config": {
+    "WP_DEBUG": true
+  },
+  "mappings": {
+    "/newsletter-subscription": "./"
+  }
+}

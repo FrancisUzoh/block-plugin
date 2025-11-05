@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\view.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\newsletter-subscription\\view.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\newsletter-subscription.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:newsletter-subscription.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\rest-endpoint.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:rest-endpoint.php||{3D2461EC-8045-4AA9-ABFB-812292AE795D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\edit.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\newsletter-subscription\\edit.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "edit.js",
+              "DocumentMoniker": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\edit.js",
+              "RelativeDocumentMoniker": "src\\newsletter-subscription\\edit.js",
+              "ToolTip": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\edit.js",
+              "RelativeToolTip": "src\\newsletter-subscription\\edit.js",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-22T14:27:34.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "view.js",
+              "DocumentMoniker": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\view.js",
+              "RelativeDocumentMoniker": "src\\newsletter-subscription\\view.js",
+              "ToolTip": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\src\\newsletter-subscription\\view.js",
+              "RelativeToolTip": "src\\newsletter-subscription\\view.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-22T14:26:52.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "newsletter-subscription.php",
+              "DocumentMoniker": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\newsletter-subscription.php",
+              "RelativeDocumentMoniker": "newsletter-subscription.php",
+              "ToolTip": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\newsletter-subscription.php",
+              "RelativeToolTip": "newsletter-subscription.php",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEYAAAAtAAAAAAAAAA==",
+              "Icon": "89320d42-7831-4f47-839a-c227d3a60919.000001|",
+              "WhenOpened": "2025-10-22T09:59:45.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "rest-endpoint.php",
+              "DocumentMoniker": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\rest-endpoint.php",
+              "RelativeDocumentMoniker": "rest-endpoint.php",
+              "ToolTip": "C:\\Users\\franc\\new-eclerx\\newsletter-subscription\\rest-endpoint.php",
+              "RelativeToolTip": "rest-endpoint.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "89320d42-7831-4f47-839a-c227d3a60919.000001|",
+              "WhenOpened": "2025-10-20T02:00:14.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
